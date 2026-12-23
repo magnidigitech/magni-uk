@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <rect width="1200" height="750" fill="#1A1918"/>
+  <rect x="115" y="92" width="970" height="566" rx="18" fill="#2A2927" stroke="#3E3D3A" stroke-width="2"/>
+  <rect x="143" y="120" width="914" height="510" rx="10" fill="#F6F5F1"/>
+  <!-- Minimal Sidebar -->
+  <rect x="143" y="120" width="210" height="510" rx="10" fill="#111110"/>
+  <rect x="335" y="120" width="18" height="510" fill="#111110"/>
+  <circle cx="182" cy="166" r="10" fill="#C2302A"/>
+  <text x="204" y="172" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">RestoBird</text>
+  <rect x="168" y="218" width="160" height="36" rx="4" fill="#C2302A"/>
+  <text x="184" y="241" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Live Operations</text>
+  <text x="184" y="286" font-family="Inter, Arial, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.58">Orders &amp; Tables</text>
+  <text x="184" y="324" font-family="Inter, Arial, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.58">Kitchen Queue</text>
+  <text x="184" y="362" font-family="Inter, Arial, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.58">Menu Control</text>
+  <text x="184" y="400" font-family="Inter, Arial, sans-serif" font-size="13" fill="#FFFFFF" opacity="0.58">Staff Shifts</text>
+  <!-- Main Area -->
+  <text x="398" y="172" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="1.8" fill="#6E6C66">HOSPITALITY TECHNOLOGY · RESTOBIRD.COM</text>
+  <text x="398" y="208" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="600" fill="#111110" letter-spacing="-0.5">Service Floor Overview</text>
+  <!-- Status Blocks (illustrative UI preview) -->
+  <rect x="398" y="240" width="194" height="106" rx="6" fill="#FFFFFF" stroke="#E4E1D9"/>
+  <text x="422" y="274" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6E6C66">Active tables</text>
+  <rect x="422" y="294" width="66" height="18" rx="3" fill="#111110"/>
+  <rect x="422" y="322" width="120" height="6" rx="3" fill="#ECEAE3"/>
+  <rect x="612" y="240" width="194" height="106" rx="6" fill="#FFFFFF" stroke="#E4E1D9"/>
+  <text x="636" y="274" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6E6C66">Open tickets</text>
+  <rect x="636" y="294" width="52" height="18" rx="3" fill="#C2302A"/>
+  <rect x="636" y="322" width="110" height="6" rx="3" fill="#ECEAE3"/>
+  <rect x="826" y="240" width="194" height="106" rx="6" fill="#FFFFFF" stroke="#E4E1D9"/>
+  <text x="850" y="274" font-family="Inter, Arial, sans-serif" font-size="12" fill="#6E6C66">Prep status</text>
+  <rect x="850" y="294" width="76" height="18" rx="3" fill="#FFCC29"/>
+  <rect x="850" y="322" width="130" height="6" rx="3" fill="#ECEAE3"/>
+  <!-- Workflow Rows -->
+  <rect x="398" y="374" width="622" height="214" rx="6" fill="#FFFFFF" stroke="#E4E1D9"/>
+  <text x="424" y="412" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#111110">Service Queue (Illustrative UI Preview)</text>
+  <line x1="424" y1="432" x2="994" y2="432" stroke="#ECEAE3"/>
+  <rect x="424" y="452" width="220" height="10" rx="3" fill="#111110" opacity="0.8"/>
+  <rect x="900" y="448" width="94" height="20" rx="4" fill="#ECEAE3"/>
+  <line x1="424" y1="486" x2="994" y2="486" stroke="#ECEAE3"/>
+  <rect x="424" y="506" width="180" height="10" rx="3" fill="#111110" opacity="0.8"/>
+  <rect x="900" y="502" width="94" height="20" rx="4" fill="#C2302A" opacity="0.18"/>
+  <line x1="424" y1="540" x2="994" y2="540" stroke="#ECEAE3"/>
+  <rect x="424" y="560" width="250" height="10" rx="3" fill="#111110" opacity="0.8"/>
+  <rect x="900" y="556" width="94" height="20" rx="4" fill="#FFCC29" opacity="0.4"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241D1A"/>
+      <stop offset="100%" stop-color="#141110"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C2302A" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFCC29" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="980" cy="140" r="340" fill="url(#glow)"/>
+  <rect x="110" y="95" width="980" height="560" rx="14" fill="#F7F5F0"/>
+  <rect x="110" y="95" width="980" height="44" rx="14" fill="#ECE8DF"/>
+  <rect x="110" y="125" width="980" height="14" fill="#ECE8DF"/>
+  <circle cx="142" cy="117" r="5" fill="#C2302A"/>
+  <circle cx="160" cy="117" r="5" fill="#FFCC29"/>
+  <circle cx="178" cy="117" r="5" fill="#D0C9BC"/>
+  <text x="600" y="122" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#6E6C66">bahubali.ca</text>
+  <!-- Editorial Split Layout -->
+  <rect x="160" y="185" width="430" height="415" rx="6" fill="#231815"/>
+  <rect x="195" y="230" width="96" height="4" fill="#FFCC29"/>
+  <text x="195" y="295" font-family="Georgia, serif" font-size="52" fill="#FFFFFF" letter-spacing="-1">Bahubali</text>
+  <text x="195" y="346" font-family="Georgia, serif" font-size="40" fill="#FFCC29" letter-spacing="-0.5">Indian Cuisine</text>
+  <text x="195" y="405" font-family="Inter, Arial, sans-serif" font-size="15" fill="#FFFFFF" opacity="0.72">Warm hospitality, rich heritage</text>
+  <text x="195" y="428" font-family="Inter, Arial, sans-serif" font-size="15" fill="#FFFFFF" opacity="0.72">and mobile-first menus · Canada</text>
+  <rect x="195" y="478" width="168" height="46" rx="4" fill="#C2302A"/>
+  <text x="279" y="506" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Explore Menu</text>
+  <!-- Culinary Editorial Blocks -->
+  <rect x="625" y="185" width="415" height="250" rx="6" fill="#E8DFD1"/>
+  <circle cx="832" cy="310" r="88" fill="#C2302A" opacity="0.16"/>
+  <circle cx="832" cy="310" r="64" fill="#C2302A"/>
+  <circle cx="832" cy="310" r="46" fill="#FFCC29" opacity="0.88"/>
+  <circle cx="832" cy="310" r="26" fill="#231815"/>
+  <rect x="625" y="458" width="198" height="142" rx="6" fill="#EFEAE1"/>
+  <text x="650" y="505" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2" fill="#C2302A">SIGNATURE</text>
+  <text x="650" y="538" font-family="Georgia, serif" font-size="22" fill="#111110">House Curries</text>
+  <text x="650" y="566" font-family="Inter, Arial, sans-serif" font-size="13" fill="#6E6C66">Chef-prepared daily</text>
+  <rect x="842" y="458" width="198" height="142" rx="6" fill="#EFEAE1"/>
+  <text x="867" y="505" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2" fill="#C2302A">LOCATION</text>
+  <text x="867" y="538" font-family="Georgia, serif" font-size="22" fill="#111110">Dine In &amp; Order</text>
+  <text x="867" y="566" font-family="Inter, Arial, sans-serif" font-size="13" fill="#6E6C66">Fast mobile booking</text>
+</svg>
