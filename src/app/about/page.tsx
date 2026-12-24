@@ -5,10 +5,16 @@ import { FinalCta } from "@/components/FinalCta";
 import { approachSteps } from "@/data/site-data";
 
 export const metadata = buildMetadata({
-  title: "About",
+  title: "About Magni Digitech UK — Founder-Led Digital Agency",
   description:
-    "Learn about Magni Digitech UK, founder Venkata Vivek Ghanta, our international portfolio across India and Canada, and our Edinburgh presence.",
+    "Meet founder Venkata Vivek Ghanta and learn about Magni Digitech UK's Edinburgh presence and international portfolio across India and Canada.",
   path: "/about",
+  keywords: [
+    "about Magni Digitech",
+    "Venkata Vivek Ghanta",
+    "digital agency Edinburgh",
+    "independent digital agency Scotland",
+  ],
 });
 
 const values = [

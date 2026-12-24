@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { CookieConsent } from "@/components/CookieConsent";
 import { siteConfig } from "@/lib/site-config";
-import { buildOrganizationJsonLd } from "@/lib/seo";
+import { buildOrganizationJsonLd, buildWebSiteJsonLd } from "@/lib/seo";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -24,26 +24,66 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
+  applicationName: "Magni Digitech UK",
   title: {
-    default: "Magni Digitech UK — Creative, Digital Marketing & Technology Agency",
+    default: "Magni Digitech UK — Digital Marketing & Web Design Agency Edinburgh",
     template: "%s | Magni Digitech UK",
   },
   description:
-    "Independent digital agency in Edinburgh, Scotland. We bring branding, websites, paid advertising, SEO, and technology together to help UK businesses grow.",
+    "Independent creative, digital marketing and technology agency serving Edinburgh, West Lothian, Scotland and the UK. Branding, websites, SEO, paid ads and automation.",
+  authors: [{ name: "Magni Digitech UK", url: siteConfig.siteUrl }],
+  creator: "Magni Digitech",
+  publisher: "Magni Digitech",
+  category: "Digital Marketing & Web Design",
   alternates: {
     canonical: siteConfig.siteUrl,
     languages: {
       "en-GB": siteConfig.siteUrl,
     },
   },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/brand/logo.svg", type: "image/svg+xml" },
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     type: "website",
     locale: "en_GB",
     url: siteConfig.siteUrl,
     siteName: "Magni Digitech UK",
-    title: "Magni Digitech UK — Creative, Digital Marketing & Technology Agency",
+    title: "Magni Digitech UK — Digital Marketing & Web Design Agency Edinburgh",
     description:
       "We build brands, digital experiences and better businesses across Edinburgh, Scotland and the UK.",
+    images: [
+      {
+        url: `${siteConfig.siteUrl}/opengraph-image`,
+        width: 1200,
+        height: 630,
+        alt: "Magni Digitech UK — Creative, Digital Marketing & Technology Agency",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Magni Digitech UK — Digital Marketing & Web Design Agency Edinburgh",
+    description:
+      "We build brands, digital experiences and better businesses across Edinburgh, Scotland and the UK.",
+    images: [`${siteConfig.siteUrl}/opengraph-image`],
   },
   verification: siteConfig.analytics.searchConsoleVerification
     ? { google: siteConfig.analytics.searchConsoleVerification }
@@ -56,6 +96,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const orgJsonLd = buildOrganizationJsonLd();
+  const webSiteJsonLd = buildWebSiteJsonLd();
 
   return (
     <html
@@ -72,6 +113,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
         />
         <Providers>
           <SiteHeader />

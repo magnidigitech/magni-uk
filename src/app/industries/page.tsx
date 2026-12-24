@@ -3,10 +3,16 @@ import { IndustriesShowcase } from "@/components/IndustriesShowcase";
 import { FinalCta } from "@/components/FinalCta";
 
 export const metadata = buildMetadata({
-  title: "Industries",
+  title: "Industries We Serve — Hospitality, Healthcare, Education & More",
   description:
-    "Discover how Magni Digitech supports hospitality, healthcare, education, real estate, retail, professional services, technology, and local businesses.",
+    "Discover how Magni Digitech UK supports hospitality, healthcare, education, real estate, retail, professional services, technology, and local Scottish businesses.",
   path: "/industries",
+  keywords: [
+    "hospitality marketing Edinburgh",
+    "healthcare web design UK",
+    "education website development",
+    "local business marketing Scotland",
+  ],
 });
 
 export default function IndustriesPage() {

@@ -3,7 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { getInsightBySlug, insights } from "@/data/insights";
-import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
+import {
+  buildArticleJsonLd,
+  buildBreadcrumbJsonLd,
+  buildMetadata,
+} from "@/lib/seo";
 import { FinalCta } from "@/components/FinalCta";
 
 export function generateStaticParams() {
@@ -24,6 +28,8 @@ export async function generateMetadata({
     path: `/insights/${article.slug}`,
     type: "article",
     publishedTime: article.publishedAt,
+    image: article.image.endsWith(".svg") ? undefined : article.image,
+    keywords: [article.category, "digital marketing UK", "Edinburgh business", "Magni Digitech"],
   });
 }
 
@@ -41,12 +47,24 @@ export default async function InsightDetailPage({
     { name: "Insights", path: "/insights" },
     { name: article.title, path: `/insights/${article.slug}` },
   ]);
+  const articleJsonLd = buildArticleJsonLd({
+    title: article.title,
+    description: article.excerpt,
+    path: `/insights/${article.slug}`,
+    image: article.image,
+    publishedAt: article.publishedAt,
+    category: article.category,
+  });
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
 
       <article className="pt-14 pb-20 md:pt-20 md:pb-28">

@@ -3,10 +3,15 @@ import { siteConfig } from "@/lib/site-config";
 import { ProjectEnquiryForm } from "@/components/ProjectEnquiryForm";
 
 export const metadata = buildMetadata({
-  title: "Start a Project",
+  title: "Start a Project — Request a Quote",
   description:
-    "Tell Magni Digitech UK about your branding, website, marketing, or software goals using our quick five-step project enquiry.",
+    "Tell Magni Digitech UK about your branding, website, SEO, advertising, or software goals using our quick five-step project enquiry.",
   path: "/start-a-project",
+  keywords: [
+    "web design quote Edinburgh",
+    "start a digital project UK",
+    "digital marketing enquiry Scotland",
+  ],
 });
 
 export default function StartAProjectPage() {

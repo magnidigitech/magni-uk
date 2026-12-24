@@ -3,7 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { getProjectBySlug, projects } from "@/data/projects";
-import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
+import {
+  buildBreadcrumbJsonLd,
+  buildCaseStudyJsonLd,
+  buildMetadata,
+} from "@/lib/seo";
 import { FinalCta } from "@/components/FinalCta";
 
 export function generateStaticParams() {
@@ -19,9 +23,17 @@ export async function generateMetadata({
   const project = getProjectBySlug(slug);
   if (!project) return {};
   return buildMetadata({
-    title: project.title,
+    title: `${project.title} — ${project.industry} Case Study`,
     description: project.summary,
     path: `/work/${project.slug}`,
+    image: project.image.endsWith(".svg") ? undefined : project.image,
+    keywords: [
+      project.title,
+      project.industry,
+      ...project.services,
+      "case study",
+      "Magni Digitech portfolio",
+    ],
   });
 }
 
@@ -42,12 +54,24 @@ export default async function CaseStudyPage({
     { name: "Work", path: "/work" },
     { name: project.title, path: `/work/${project.slug}` },
   ]);
+  const caseStudyJsonLd = buildCaseStudyJsonLd({
+    title: project.title,
+    description: project.summary,
+    path: `/work/${project.slug}`,
+    image: project.image,
+    client: project.client,
+    industry: project.industry,
+  });
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudyJsonLd) }}
       />
 
       {/* Case Study Hero */}

@@ -12,6 +12,23 @@ import { CountUp, Reveal } from "@/components/MotionPrimitives";
 import { ServicesShowcase } from "@/components/ServicesShowcase";
 import { IndustriesShowcase } from "@/components/IndustriesShowcase";
 import { FinalCta } from "@/components/FinalCta";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata = buildMetadata({
+  title: "Magni Digitech UK — Digital Marketing & Web Design Agency Edinburgh",
+  description:
+    "Independent creative, digital marketing and technology agency in Edinburgh, Scotland. Branding, websites, e-commerce, SEO, Google & Meta ads, and custom software for UK businesses.",
+  path: "",
+  keywords: [
+    "digital marketing agency Edinburgh",
+    "web design Edinburgh",
+    "SEO agency Edinburgh",
+    "website development Scotland",
+    "branding agency Edinburgh",
+    "PPC agency Edinburgh",
+    "digital marketing West Lothian",
+  ],
+});
 
 export default function HomePage() {
   return (

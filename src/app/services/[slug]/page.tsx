@@ -4,7 +4,12 @@ import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { getServiceBySlug, services } from "@/data/services";
 import { projects } from "@/data/projects";
-import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
+import {
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  buildMetadata,
+  buildServiceJsonLd,
+} from "@/lib/seo";
 import { ContactForm } from "@/components/ContactForm";
 import { FinalCta } from "@/components/FinalCta";
 
@@ -21,9 +26,16 @@ export async function generateMetadata({
   const service = getServiceBySlug(slug);
   if (!service) return {};
   return buildMetadata({
-    title: service.title,
+    title: `${service.title} in Edinburgh & UK`,
     description: service.shortDescription,
     path: `/services/${service.slug}`,
+    keywords: [
+      service.title,
+      `${service.title} Edinburgh`,
+      `${service.title} Scotland`,
+      `${service.title} UK`,
+      `${service.division} agency Edinburgh`,
+    ],
   });
 }
 
@@ -48,12 +60,27 @@ export default async function ServiceDetailPage({
     { name: "Services", path: "/services" },
     { name: service.title, path: `/services/${service.slug}` },
   ]);
+  const serviceJsonLd = buildServiceJsonLd({
+    name: service.title,
+    description: service.shortDescription,
+    path: `/services/${service.slug}`,
+    serviceType: service.title,
+  });
+  const faqJsonLd = buildFaqJsonLd(service.faqs);
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
       {/* Hero */}

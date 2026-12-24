@@ -5,10 +5,15 @@ import { siteConfig } from "@/lib/site-config";
 import { ContactForm } from "@/components/ContactForm";
 
 export const metadata = buildMetadata({
-  title: "Contact",
+  title: "Contact Magni Digitech UK — Edinburgh, Scotland",
   description:
-    "Get in touch with Magni Digitech UK in Edinburgh, Scotland. Discuss branding, websites, paid advertising, SEO, or custom software.",
+    "Get in touch with Magni Digitech UK to discuss branding, web design, paid advertising, SEO, e-commerce, or custom software projects across Scotland and the UK.",
   path: "/contact",
+  keywords: [
+    "contact digital agency Edinburgh",
+    "web design enquiry Scotland",
+    "Magni Digitech UK email",
+  ],
 });
 
 export default function ContactPage() {

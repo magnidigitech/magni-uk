@@ -5,10 +5,16 @@ import { insights } from "@/data/insights";
 import { FinalCta } from "@/components/FinalCta";
 
 export const metadata = buildMetadata({
-  title: "Insights",
+  title: "Insights — UK Web Design, SEO & Digital Marketing Guides",
   description:
-    "Practical guides on UK website costs, Google Ads vs Meta Ads, and local SEO written in plain British English.",
+    "Practical guides on UK website costs, Google Ads vs Meta Ads, and local SEO for Edinburgh and Scottish businesses—written in plain British English.",
   path: "/insights",
+  keywords: [
+    "business website cost UK",
+    "Google Ads vs Meta Ads local business",
+    "local SEO Edinburgh",
+    "digital marketing guides Scotland",
+  ],
 });
 
 export default function InsightsPage() {

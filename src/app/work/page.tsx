@@ -4,10 +4,16 @@ import { WorkFilterGrid } from "@/components/WorkFilterGrid";
 import { FinalCta } from "@/components/FinalCta";
 
 export const metadata = buildMetadata({
-  title: "Our Work",
+  title: "Our Work — Portfolio & Case Studies",
   description:
-    "Explore selected websites, e-commerce storefronts, and digital platforms delivered across education, hospitality, real estate, and technology.",
+    "Explore websites, e-commerce storefronts, and digital platforms delivered by Magni Digitech across education, hospitality, real estate, and technology.",
   path: "/work",
+  keywords: [
+    "web design portfolio",
+    "digital agency case studies",
+    "Magni Digitech work",
+    "website development examples",
+  ],
 });
 
 export default function WorkPage() {

@@ -5,10 +5,18 @@ import { services, type ServiceDivision } from "@/data/services";
 import { FinalCta } from "@/components/FinalCta";
 
 export const metadata = buildMetadata({
-  title: "Services",
+  title: "Digital Marketing, Web Design & Technology Services",
   description:
-    "Explore branding, social media marketing, paid advertising, SEO, web design, e-commerce, software development, and AI automation from Magni Digitech UK.",
+    "Explore branding, social media marketing, Google & Meta paid advertising, SEO, web design, e-commerce, custom software, and AI automation for UK businesses.",
   path: "/services",
+  keywords: [
+    "digital marketing services Edinburgh",
+    "web design services Scotland",
+    "SEO services Edinburgh",
+    "PPC management UK",
+    "branding agency Scotland",
+    "AI automation services UK",
+  ],
 });
 
 const divisions: ServiceDivision[] = ["Creative", "Marketing", "Technology"];
